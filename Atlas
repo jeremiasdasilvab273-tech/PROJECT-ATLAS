@@ -1,0 +1,23 @@
+PROJECT-ATLAS
+│
+├── docs
+│   ├── 01-visao
+│   ├── 02-mercado
+│   ├── 03-prd
+│   ├── 04-arquitetura
+│   ├── 05-banco
+│   ├── 06-api
+│   ├── 07-ui
+│   ├── 08-ia
+│   ├── 09-roadmap
+│   └── 10-testes
+│
+├── frontend
+│
+├── backend
+│
+├── mobile
+│
+├── database
+│
+└── README.md
